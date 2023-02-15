@@ -1,3 +1,4 @@
 실제 DB에 저장된 걸 확인해야하는 테스트에선 @Transactional을 적용하지 않아, 테스트 코드에서 저장된 엔티티를 지우는 rollback 과정이 필요했습니다. h2같은 인메모리 테스트 DB를 쓰면 지울 필요가 없겠지만, 실제 DB로도 테스트 하게 될 수도 있을 것 같아서 rollback 로직을 구현했습니다. 이 때 테스트 데이터 삭제를 위해 특정 데이터를 삭제하는 JPA 메서드를 새로 만들지 않고, QueryDSL로 구현함으로써 테스트코드가 프로덕션코드에 많은 영향을 주는 것을 방지했습니다. 
 
-테스트 메서드 내에서 queryDSL로 delete/update 쿼리를 보내려니 @Transactional로 꼭 감싸줘야한다고 오류가 발생했는데, Self-Invocation 때문에 외부 클래스에 rollback 메서드를 정의해놓고 테스트 메서드에서 호출하도록 했습니다.
+테스트 메서드 내에서 queryDSL로 delete/update 쿼리를 보내려니 @Transactional로 꼭 감싸줘야한다고 오류가 발생했는데, Self-Invocation 때문에 [외부 클래스에 rollback 메서드를 정의](https://github.com/leehyeonmin34/weather_reminder/blob/main/src/test/java/com/leehyeonmin34/weather_reminder/global/batch/load_info/LoadInfoBatchRollback.java)해놓고 [테스트 메서드에서 호출](https://github.com/leehyeonmin34/weather_reminder/blob/main/src/test/java/com/leehyeonmin34/weather_reminder/global/batch/load_info/LoadInfoBatchTest.java)하도록 했습니다.
+
