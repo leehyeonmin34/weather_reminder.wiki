@@ -1,0 +1,1 @@
+Item Writer엔 Jdbc용과 JPA용이 있었는데, 사용은 JPA용이 더 편리했지만, JPA용은 배치 인서트가 불가능해, Jdbc Item Writer를 선택해 진행했습니다.
