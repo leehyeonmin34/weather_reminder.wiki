@@ -1,0 +1,3 @@
+Spring Batch의 Step에선 reader, processor, writer가 각자의 역할을 수행하고, 이 때 processor는 1개의 아이템을 받아 처리 후 그 1개의 아이템을 writer가 받아, 청크 사이즈만큼 모이면 write(List<T>) 메서드를 호출해 배치 인서트로 저장하는 구조입니다. 그런데 제가 만든 processor는 1개의 아이템을 받아 리스트를 writer에 보내주는 구조였습니다. 이렇게 되면 writer에선 일반 리스트가 아닌 중첩리스트를 받는 write(List<List<T>>)가 이뤄지기 때문에, 기존 JdbcBatchItemWriter로는 저장할 수 없었습니다.
+
+그래서 ItemWriter<T>가 아닌 ItemWriter<List<T>>를 구현하는 클래스를 만들고, write 메서드를 오버라이드해서, 인자로 받은 중첩리스트를 flattening하고, 생성자로 주입된 ItemWriter<T>의 write 메서드를 호출함으로써 BatchInsert를 수행했습니다.
