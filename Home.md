@@ -8,7 +8,8 @@
 - [Batch ItemWriter에 List 전달하기](https://github.com/leehyeonmin34/weather_reminder/wiki/Batch-ItemWriter%EC%97%90-List-%EC%A0%84%EB%8B%AC%ED%95%98%EA%B8%B0)
 - [배치 인서트를 위해 JdbcBatchItemWriter를 선택](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B0%B0%EC%B9%98-%EC%9D%B8%EC%84%9C%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%B4-JdbcBatchItemWriter%EB%A5%BC-%EC%84%A0%ED%83%9D)
 
-
+### 쿼리 최적화
+- []
 
 ### 테스트
 - [다양한 시나리오를 고려한 TDD, BDD 유닛 테스트](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-TDD,-BDD-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8)
