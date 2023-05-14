@@ -9,7 +9,7 @@
 - [배치 인서트를 위해 JdbcBatchItemWriter를 선택](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B0%B0%EC%B9%98-%EC%9D%B8%EC%84%9C%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%B4-JdbcBatchItemWriter%EB%A5%BC-%EC%84%A0%ED%83%9D)
 
 ### 쿼리 최적화
-- []
+- [deleteAll 대신 deleteAllInBatch를 사용해 2N개의 쿼리를 2개로](https://github.com/leehyeonmin34/weather_reminder/wiki/deleteAll-%EB%8C%80%EC%8B%A0-deleteAllInBatch%EB%A1%9C-2N%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EB%A5%BC-2%EA%B0%9C%EB%A1%9C)
 
 ### 테스트
 - [다양한 시나리오를 고려한 TDD, BDD 유닛 테스트](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-TDD,-BDD-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8)
