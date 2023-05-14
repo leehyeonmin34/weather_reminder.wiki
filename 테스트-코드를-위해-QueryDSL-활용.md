@@ -3,6 +3,7 @@
 테스트 메서드 내에서 queryDSL로 delete/update 쿼리를 보내려니 @Transactional로 꼭 감싸줘야한다고 오류가 발생했는데, Self-Invocation 때문에 [외부 클래스에 rollback 메서드를 정의](https://github.com/leehyeonmin34/weather_reminder/blob/main/src/test/java/com/leehyeonmin34/weather_reminder/global/batch/load_info/LoadInfoBatchRollback.java)해놓고 [테스트 메서드에서 호출](https://github.com/leehyeonmin34/weather_reminder/blob/14f47cbec7ee3c7002747427e43ae9aa52ce363f/src/test/java/com/leehyeonmin34/weather_reminder/global/batch/load_info/LoadInfoBatchTest.java#L75)하도록 했습니다.
 
 
+
 테스트 클래스 바깥에 선언된 querydsl rollback 메서드
 ```java
     @Transactional(readOnly = false)
@@ -18,6 +19,7 @@
         transaction.commit();
     }
 ```
+
 
 
 테스트 메서드에서 호출된 querydsl 메서드
