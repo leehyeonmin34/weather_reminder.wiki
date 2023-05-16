@@ -1,0 +1,31 @@
+> ### 요약
+> saveAll 메서드를 사용하니 N개의 Insert문이 발생했고 이를 Batch Insert가 나가도록 설정했다. 이렇게 실행되는 쿼리문을 직접 보면서 이유를 알아가고 내부 작동방식을 알아보고 하나씩 수정해나가는 게 재미있었다. 
+
+# 문제
+saveAll 메서드를 사용할 때 Iterable의 모든 원소에 대해 Insert문이 1개씩 나가는 문제가 있었다. DB 통신이 잦아지면 시간도 오래걸리고 병목이 될 가능성이 있기 때문에, 이걸 배치 인서트로 바꿔야 했다.
+
+# 원인
+Hibernate에선 AutoIncrement(GenerationType.IDENTITY)일 경우엔 각각 인서트된다고 한다. 왜냐하면 Hibernate의 메커니즘 상 Entity의 id를 알 수 없는 경우 트랜잭션을 지원하는 쓰기 지연과 충돌이 발생하기 때문이라고 한다. 
+
+# 해결
+AutoIncrement가 아닌 키를 가진 엔티티에라도 배치 인서트를 적용하기 위해 구글링해봤는데, 아래와 같은 설정으로 간단하게 설정될 수 있었다. 
+
+```yaml
+spring:
+  jpa:
+    properties:
+      hibernate:
+        order_inserts: true
+        order_updates: true
+        jdbc:
+          batch_size: 500
+  datasource:
+     url: jdbc:mysql:://DB주소:포트/스키마?rewriteBatchedStatements=true
+
+```
+
+# 결과
+스프링에서 나오는 로그에는 배치인서트가 표현되지 않았지만, MySQL에서 실제로 실행되는 쿼리 로그를 보니 배치인서트가 잘 실행됨을 볼 수 있었다.
+
+# 느낀 점
+이렇게 실행되는 쿼리문을 직접 보면서 이유를 알아가고 내부 작동방식을 알아보고 하나씩 수정해나가는 게 재미있었다. 
