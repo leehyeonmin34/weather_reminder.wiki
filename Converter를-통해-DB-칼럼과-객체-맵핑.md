@@ -24,7 +24,7 @@ public enum WeatherDataType {
 # 해결
 저는 이런 부분에 대해 Converter를 적극적으로 활용했습니다. 주로 code 값을 DB에 저장했고, DB에서 자바로 불러올 땐 code를 기반으로 다시 enum 혹은 참조형 자료형으로 가져오도록 했습니다. 
 
-```
+```java
 @Converter
 @Component
 public class WeatherDataTypeConverter implements AttributeConverter<WeatherDataType, String> {
