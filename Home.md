@@ -22,6 +22,6 @@
 - [테스트 롤백을 위해 QueryDSL 활용](https://github.com/leehyeonmin34/weather_reminder/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%A1%A4%EB%B0%B1%EC%9D%84-%EC%9C%84%ED%95%B4-QueryDSL-%ED%99%9C%EC%9A%A9)
 
 ### 기타 
-- [Converter를 통해 DB ](https://github.com/leehyeonmin34/weather_reminder/wiki/Converter%EB%A5%BC-%ED%86%B5%ED%95%B4-DB-%EC%B9%BC%EB%9F%BC%EA%B3%BC-%EA%B0%9D%EC%B2%B4-%EB%A7%B5%ED%95%91)
+- [Converter를 통해 DB 칼럼과 객체 맵핑](https://github.com/leehyeonmin34/weather_reminder/wiki/Converter%EB%A5%BC-%ED%86%B5%ED%95%B4-DB-%EC%B9%BC%EB%9F%BC%EA%B3%BC-%EA%B0%9D%EC%B2%B4-%EB%A7%B5%ED%95%91)
 
 
