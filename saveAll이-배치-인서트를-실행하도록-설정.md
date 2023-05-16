@@ -28,7 +28,7 @@ spring:
 스프링에서 나오는 로그에는 배치인서트가 표현되지 않았지만, MySQL에서 실제로 실행되는 쿼리 로그를 보니 배치인서트가 잘 실행됨을 볼 수 있었다.
 MySQL의 로그를 보기 위해선 db source url에 아래를 추가하면 된다.
 ```yaml
-&profileSQL=true&logger=Slf4JLogger&maxQuerySizeToLog=999999
+jdbc:mysql://[유알엘]&profileSQL=true&logger=Slf4JLogger&maxQuerySizeToLog=999999
 ```
 
 # 느낀 점
