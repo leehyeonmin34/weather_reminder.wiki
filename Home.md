@@ -13,7 +13,7 @@
 
 ### 쿼리 최적화
 - [deleteAll 대신 deleteAllInBatch를 사용해 2N개의 쿼리를 2개로](https://github.com/leehyeonmin34/weather_reminder/wiki/deleteAll-%EB%8C%80%EC%8B%A0-deleteAllInBatch%EB%A1%9C-2N%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EB%A5%BC-2%EA%B0%9C%EB%A1%9C)
-- [[진행중] 복합인덱스로 풀스캔 방지](https://github.com/leehyeonmin34/weather_reminder/wiki/%5B%EC%A7%84%ED%96%89-%EC%A4%91%5D-%EB%B3%B5%ED%95%A9%EC%9D%B8%EB%8D%B1%EC%8A%A4%EB%A1%9C-%ED%92%80%EC%8A%A4%EC%BA%94-%EB%B0%A9%EC%A7%80)
+- [복합인덱스로 풀스캔 방지](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B3%B5%ED%95%A9%EC%9D%B8%EB%8D%B1%EC%8A%A4%EB%A1%9C-%ED%92%80%EC%8A%A4%EC%BA%94-%EB%B0%A9%EC%A7%80)
 
 ### 테스트
 - [다양한 시나리오를 고려한 TDD, BDD 유닛 테스트](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-TDD,-BDD-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8)
