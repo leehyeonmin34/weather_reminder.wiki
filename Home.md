@@ -1,33 +1,42 @@
 # 문제 해결
 
-### 비동기 메시지 큐
+## 비동기 메시지 큐
 [🔗 캐시와 배치, 비동기를 활용한 빠른 알림 생성](https://github.com/leehyeonmin34/weather_reminder/wiki/%EC%BA%90%EC%8B%9C%EC%99%80-%EB%B0%B0%EC%B9%98,-%EB%B9%84%EB%8F%99%EA%B8%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B9%A0%EB%A5%B8-%EC%95%8C%EB%A6%BC-%EC%83%9D%EC%84%B1)
 
 [🔗 코드 수준에서 메시지 큐 구현](https://github.com/leehyeonmin34/weather_reminder/wiki/%EC%BD%94%EB%93%9C-%EC%88%98%EC%A4%80%EC%97%90%EC%84%9C-%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%81%90-%EA%B5%AC%ED%98%84)
 
-### 배치
+<br />
+
+## 배치
 [🔗 Batch ItemWriter에 List 전달하기](https://github.com/leehyeonmin34/weather_reminder/wiki/Batch-ItemWriter%EC%97%90-List-%EC%A0%84%EB%8B%AC%ED%95%98%EA%B8%B0)
 
 [🔗 배치 인서트를 위해 JdbcBatchItemWriter를 선택](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B0%B0%EC%B9%98-%EC%9D%B8%EC%84%9C%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%B4-JdbcBatchItemWriter%EB%A5%BC-%EC%84%A0%ED%83%9D)
 
-### 공공API
+<br />
+
+## 공공API
 [🔗 @Retryable을 활용해 API 요청 타임아웃 및 재시도 설정](https://github.com/leehyeonmin34/weather_reminder/wiki/@Retryable%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%B4-API-%EC%9A%94%EC%B2%AD-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%EB%B0%8F-%EC%9E%AC%EC%8B%9C%EB%8F%84-%EC%84%A4%EC%A0%95)
 
-### 쿼리 최적화
+<br />
+
+## 쿼리 최적화
 [🔗 deleteAll 대신 deleteAllInBatch를 사용해 2N개의 쿼리를 2개로](https://github.com/leehyeonmin34/weather_reminder/wiki/deleteAll-%EB%8C%80%EC%8B%A0-deleteAllInBatch%EB%A1%9C-2N%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EB%A5%BC-2%EA%B0%9C%EB%A1%9C)
 
 [🔗 saveAll이 배치 인서트를 실행하도록 설정](https://github.com/leehyeonmin34/weather_reminder/wiki/saveAll%EC%9D%B4-%EB%B0%B0%EC%B9%98-%EC%9D%B8%EC%84%9C%ED%8A%B8%EB%A5%BC-%EC%8B%A4%ED%96%89%ED%95%98%EB%8F%84%EB%A1%9D-%EC%84%A4%EC%A0%95)
 
 [🔗 복합인덱스로 풀스캔 방지(쿼리 실행계획 확인)](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B3%B5%ED%95%A9%EC%9D%B8%EB%8D%B1%EC%8A%A4%EB%A1%9C-%ED%92%80%EC%8A%A4%EC%BA%94-%EB%B0%A9%EC%A7%80-(%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89%EA%B3%84%ED%9A%8D-%ED%99%95%EC%9D%B8))
 
-### 테스트
+<br />
+
+## 테스트
 [🔗 다양한 시나리오를 고려한 TDD, BDD 유닛 테스트](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-TDD,-BDD-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 [🔗 테스트 코드를 위한 환경 구축](https://github.com/leehyeonmin34/weather_reminder/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 
 [🔗 테스트 롤백을 위해 QueryDSL 활용](https://github.com/leehyeonmin34/weather_reminder/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%A1%A4%EB%B0%B1%EC%9D%84-%EC%9C%84%ED%95%B4-QueryDSL-%ED%99%9C%EC%9A%A9)
 
-### 기타 
+<br />
+## 기타 
 [🔗 Converter를 통해 DB 칼럼과 객체 맵핑](https://github.com/leehyeonmin34/weather_reminder/wiki/Converter%EB%A5%BC-%ED%86%B5%ED%95%B4-DB-%EC%B9%BC%EB%9F%BC%EA%B3%BC-%EA%B0%9D%EC%B2%B4-%EB%A7%B5%ED%95%91)
 
 
