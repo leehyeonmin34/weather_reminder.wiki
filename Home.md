@@ -8,7 +8,7 @@
 <br />
 
 ## 배치
-[🔗 Batch ItemWriter에 List 전달하기](https://github.com/leehyeonmin34/weather_reminder/wiki/Batch-ItemWriter%EC%97%90-List-%EC%A0%84%EB%8B%AC%ED%95%98%EA%B8%B0)
+[🔗 SpringBatch ItemWriter에 List 전달하기](https://github.com/leehyeonmin34/weather_reminder/wiki/SpringBatch-ItemWriter%EC%97%90-List-%EC%A0%84%EB%8B%AC%ED%95%98%EA%B8%B0)
 
 [🔗 배치 인서트를 위해 JdbcBatchItemWriter를 선택](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B0%B0%EC%B9%98-%EC%9D%B8%EC%84%9C%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%B4-JdbcBatchItemWriter%EB%A5%BC-%EC%84%A0%ED%83%9D)
 
