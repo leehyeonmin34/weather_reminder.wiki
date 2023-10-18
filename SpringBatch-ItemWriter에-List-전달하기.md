@@ -1,8 +1,8 @@
-Spring Batch의 Step에선 reader, processor, writer가 각자의 역할을 수행하는데, 이 때 processor는 1개의 아이템을 받아 처리 후 그 1개의 아이템을 writer가 받아, 청크 사이즈만큼 모이면 write(List<T>) 메서드를 호출해 배치 인서트로 저장하는 구조입니다. 그런데 제가 만든 processor는 1개의 아이템을 받아 리스트를 writer에 보내주는 구조였습니다. 이렇게 되면 writer에선 일반 리스트가 아닌 중첩리스트를 받는 write(List<List<T>>)가 이뤄지기 때문에, 기존 JdbcBatchItemWriter로는 저장할 수 없었습니다.
+Spring Batch의 Step에선 reader, processor, writer가 각자의 역할을 수행하는데, 이 때 processor는 1개의 아이템을 받아 처리 후 그 1개의 아이템을 writer가 받아, 청크 사이즈만큼 모이면 write(List<T>) 메서드를 호출해 배치 인서트로 저장하는 구조입니다. 그런데 제가 만든 processor는 1개의 아이템을 받아 n개의 엔티티를 생성하는 로직이었습니다. writer가 1개가 아니라 n개를 받아야하는 상황인 것입니다. 이렇게 되면 writer에서 엔티티를 저장할 때 중첩리스트를 받는 write(List<List<T>>)가 이뤄지기 때문에, 기존 JdbcBatchItemWriter로는 저장할 수 없었습니다.
 
 그래서 ItemWriter<T>가 아닌 ItemWriter<List<T>>를 구현하는 클래스를 만들고, write 메서드를 오버라이드해서, 인자로 받은 중첩리스트를 flattening하고, 생성자로 주입된 ItemWriter<T>의 write 메서드를 호출함으로써 BatchInsert를 수행했습니다.
 
-![IMG_2A5BE69742A6-1](https://user-images.githubusercontent.com/66104031/219055549-722c3349-d700-4b45-9004-dd60f38cdd4c.jpeg)
+<img width="1252" alt="image" src="https://github.com/leehyeonmin34/dambae200/assets/66104031/25e4941a-29b2-4212-b247-d928ff2ffd3a">
 
 
 [🔗 중첩 리스트를 받아 배치 인서트를 수행하는 커스텀 Writer 클래스](https://github.com/leehyeonmin34/weather_reminder/blob/main/src/main/java/com/leehyeonmin34/weather_reminder/global/batch/comon/JdbcBatchListItemWriter.java)
