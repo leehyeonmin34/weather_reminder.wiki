@@ -21,7 +21,7 @@
 
 ## 쿼리 최적화
 
-[🔗 복합인덱스로 풀스캔 방지(쿼리 실행계획 확인) 🔥](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B3%B5%ED%95%A9%EC%9D%B8%EB%8D%B1%EC%8A%A4%EB%A1%9C-%ED%92%80%EC%8A%A4%EC%BA%94-%EB%B0%A9%EC%A7%80-(%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89%EA%B3%84%ED%9A%8D-%ED%99%95%EC%9D%B8))
+[🔗 복합인덱스로 조회성능 900% 개선(쿼리 실행계획 확인) 🔥](https://github.com/leehyeonmin34/weather_reminder/wiki/%EB%B3%B5%ED%95%A9%EC%9D%B8%EB%8D%B1%EC%8A%A4%EB%A1%9C-%EC%A1%B0%ED%9A%8C%EC%84%B1%EB%8A%A5-900%25-%EA%B0%9C%EC%84%A0-(%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89%EA%B3%84%ED%9A%8D-%ED%99%95%EC%9D%B8))
 
 [🔗 deleteAll 대신 deleteAllInBatch를 사용해 2N개의 쿼리를 2개로](https://github.com/leehyeonmin34/weather_reminder/wiki/deleteAll-%EB%8C%80%EC%8B%A0-deleteAllInBatch%EB%A1%9C-2N%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EB%A5%BC-2%EA%B0%9C%EB%A1%9C)
 
