@@ -5,7 +5,7 @@ Spring Batch의 Step에선 reader, processor, writer가 각자의 역할을 수�
 
 그래서 ItemWriter<T>가 아닌 ItemWriter<List<T>>를 구현하는 클래스를 만들고, write 메서드를 오버라이드해서, 인자로 받은 중첩리스트를 flattening하고, 생성자로 주입된 ItemWriter<T>의 write 메서드를 호출함으로써 BatchInsert를 수행했습니다.
 
-<img width="1252" alt="image" src="https://github.com/leehyeonmin34/dambae200/assets/66104031/25e4941a-29b2-4212-b247-d928ff2ffd3a">
+<img width="1240" alt="image" src="https://github.com/leehyeonmin34/weather_reminder/assets/66104031/796390a6-9e7e-4f1f-8f15-2c131719e478">
 
 
 [🔗 중첩 리스트를 받아 배치 인서트를 수행하는 커스텀 Writer 클래스](https://github.com/leehyeonmin34/weather_reminder/blob/main/src/main/java/com/leehyeonmin34/weather_reminder/global/batch/comon/JdbcBatchListItemWriter.java)
