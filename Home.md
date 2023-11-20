@@ -8,7 +8,7 @@
 # 문제 해결
 
 ## 비동기 처리
-[🔗 캐시와 배치, 비동기를 활용한 빠른 알림 생성 🔥](https://github.com/leehyeonmin34/weather_reminder/wiki/%EC%BA%90%EC%8B%9C%EC%99%80-%EB%B0%B0%EC%B9%98,-%EB%B9%84%EB%8F%99%EA%B8%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B9%A0%EB%A5%B8-%EC%95%8C%EB%A6%BC-%EC%83%9D%EC%84%B1)
+[🔗 캐시와 배치, 비동기를 활용해 667% 빠른 알림 생성 🔥](https://github.com/leehyeonmin34/weather_reminder/wiki/%EC%BA%90%EC%8B%9C%EC%99%80-%EB%B0%B0%EC%B9%98,-%EB%B9%84%EB%8F%99%EA%B8%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-667%25-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EC%95%8C%EB%A6%BC-%EC%83%9D%EC%84%B1)
 
 [🔗 코드 수준에서 메시지 큐 구현 🔥](https://github.com/leehyeonmin34/weather_reminder/wiki/%EC%BD%94%EB%93%9C-%EC%88%98%EC%A4%80%EC%97%90%EC%84%9C-%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%81%90-%EA%B5%AC%ED%98%84)
 
