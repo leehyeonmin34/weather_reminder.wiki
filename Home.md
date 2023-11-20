@@ -44,7 +44,7 @@
 
 [🔗 saveAll이 배치 인서트를 실행하도록 설정해 N개의 쿼리를 1개로](https://github.com/leehyeonmin34/weather_reminder/wiki/saveAll%EC%9D%B4-%EB%B0%B0%EC%B9%98-%EC%9D%B8%EC%84%9C%ED%8A%B8%EB%A5%BC-%EC%8B%A4%ED%96%89%ED%95%98%EB%8F%84%EB%A1%9D-%EC%84%A4%EC%A0%95)
 
-<br/>
+<br />
 
 ## 기타 
 [🔗 DB 용량을 줄이기 위해 Converter로 Java 객체를 DB 칼럼에 맵핑](https://github.com/leehyeonmin34/weather_reminder/wiki/Converter%EB%A5%BC-%ED%86%B5%ED%95%B4-DB-%EC%B9%BC%EB%9F%BC%EA%B3%BC-%EA%B0%9D%EC%B2%B4-%EB%A7%B5%ED%95%91)
